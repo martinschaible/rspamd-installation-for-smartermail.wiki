@@ -5,6 +5,6 @@
 Table of contents:
 
 * [Installation of the dependencies](installation-of-the-dependencies)
-* [Installation nginx](installation-nginx)
 * [Installation Rspamd](installation-rspamd)
+* [Installation nginx](installation-nginx)
 * [Configuration SmarterMail](configuration-smarterMail)
