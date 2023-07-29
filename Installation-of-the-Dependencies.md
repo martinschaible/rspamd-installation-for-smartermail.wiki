@@ -1,4 +1,4 @@
-### Redis
+## Redis
 
 ```  
 # yum install redis
