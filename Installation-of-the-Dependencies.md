@@ -1,4 +1,4 @@
-## OS Update and EPELRelease
+## OS Update and EPEL Release
 
 After i created a brand new server, i update all packages and the EPEL Release needs to be installed:
 
