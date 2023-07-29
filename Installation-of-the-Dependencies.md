@@ -1,34 +1,46 @@
+## OS Update and EPELRelease
+
+After i created a brand new server, i update all packages and the EPEL Release needs to be installed:
+
+```
+# yum update
+# yum install epel-release
+```
+
 ## Redis
+
+Rspamd uses **Redis **as a storage for non-volatile data. Let's install Redis now:
 
 ```  
 # yum install redis
 ```
 
-Der Redis-Dienst soll beim Systemstart automatisch starten
+Redis must start automatcally after a system start:
 
 ```
 # systemctl enable redis
 ```
 
-Die Betriebsart muss noch geändert werden. Dazu wird die Datei `/etc/redis.conf` bearbeitet. Der Wert `no` wird auf `systemd` geändert.
+The general setting `supervised` needs to be changed from `no` to `systemd`. The can be changed in the file `/etc/redis.conf`.
 
 ```
 supervised systemd
 ```
 
-Den Redis-Dienst starten und prüfen
+Let's now start Redis and check the status:
 
 ```
 # systemctl start redis
 # systemctl status redis
 ```
 
-Prüfen wir, ob Redis am Leben ist:
+Finally ping should answer us with a nice PONG:
 
 ```
 # redis-cli ping
 ```
 
 ### Links
+* [EPEL Release](https://docs.fedoraproject.org/en-US/epel/)
 * [Redis](https://redis.io)
 * [How to Install Redis on AlmaLinux 8](https://dev.to/inneutroncloud/how-to-install-redis-on-almalinux-8-52k)
