@@ -1,4 +1,4 @@
-# Rspamd installation and configuration for Smartermail!
+## Rspamd installation and configuration for use with Smartermail
 
 Table of contents:
 
