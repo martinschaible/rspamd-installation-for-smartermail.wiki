@@ -17,3 +17,27 @@ yum update
 yum install rspamd
 ```
 
+The product should start at startup of the server:
+
+```
+systemctl enable rspamd
+```
+
+Rspamd lives in the following directories:
+
+* `/etc/rspamd/local.d`
+* `/etc/rspamd/maps.d`
+* `/etc/rspamd/modules.d`
+* `/etc/rspamd/override.d`
+* `/etc/rspamd/scores.d`
+* `/usr/share/rspamd`
+
+:heavy_exclamation_mark: We *only* change files in the folders `/etc/rspamd/local.d` and `/etc/rspamd/override.d`:heavy_exclamation_mark:
+
+Rspamd offers a cool system to apply changes by extending existing configuration files.
+
+## Configuration Rspamd
+
+
+
+ 
