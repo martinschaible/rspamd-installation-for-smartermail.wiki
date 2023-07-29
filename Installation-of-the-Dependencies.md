@@ -9,13 +9,13 @@ After i created a brand new server, i update all packages and the EPEL Release n
 
 ## Redis
 
-Rspamd uses **Redis **as a storage for non-volatile data. Let's install Redis now:
+Rspamd uses **Redis** as a storage for non-volatile data. Let's install Redis now:
 
 ```  
 # yum install redis
 ```
 
-Redis must start automatcally after a system start:
+Redis must start automatically after a system start:
 
 ```
 # systemctl enable redis
