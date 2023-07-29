@@ -40,7 +40,19 @@ Finally ping should answer us with a nice PONG:
 # redis-cli ping
 ```
 
+## DNS Resolver Unbound
+
+Rspamd uses DNS requests very heavy. A local recursive resolver is needed. Let's install Unbound now:
+
+```  
+# yum install unbound
+```
+
+:bell: The configuration is still in progress. This article will be finished soon.
+
+
 ### Links
 * [EPEL Release](https://docs.fedoraproject.org/en-US/epel/)
 * [Redis](https://redis.io)
 * [How to Install Redis on AlmaLinux 8](https://dev.to/inneutroncloud/how-to-install-redis-on-almalinux-8-52k)
+* [Unbound](https://nlnetlabs.nl/projects/unbound/about/)
