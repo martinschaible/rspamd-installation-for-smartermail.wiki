@@ -38,7 +38,7 @@ Rspamd offers a cool system to apply changes by extending existing configuration
 
 ## Configuration Rspamd
 
-After starting Rspamd, i had many errors related to Redis in the log. I had to replace `localhost` with `127.0.0.1`.
+After starting Rspamd, i had many errors related to Redis in the log. Replacing `localhost` with `127.0.0.1` did help.
 Create the new file `/etc/rspamd/local.d/redis.conf` and these two settings:
 
 ```
