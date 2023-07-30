@@ -1,1 +1,1 @@
-Rspamd Installation for use with SmarterMail - Table of Content
+Rspamd Installation for use with SmarterMail - Hua
