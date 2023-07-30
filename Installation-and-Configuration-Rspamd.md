@@ -25,7 +25,7 @@ systemctl enable rspamd
 
 :point_up: Rspamd is ready now to startup. First will will apply a valid configuration.
 
-## Configuration Rspamd
+## Directories
 
 Rspamd lives in the following directories:
 
