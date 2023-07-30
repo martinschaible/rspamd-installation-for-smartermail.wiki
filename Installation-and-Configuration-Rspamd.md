@@ -13,14 +13,14 @@ For AlmaLinux 8 we continue with this:
 Then we update the system and the installation can be started:
 
 ```
-yum update
-yum install rspamd
+# yum update
+# yum install rspamd
 ```
 
 The product should start at startup of the server:
 
 ```
-systemctl enable rspamd
+# systemctl enable rspamd
 ```
 
 :point_up: Rspamd is ready now to startup. First will will apply a valid configuration.
@@ -93,7 +93,7 @@ Also the module *RBL* could be disabled, but it makes sense to let it active to 
 Now the password for accessing the WebGui must be set. This will be done on the shell with the commandline administration tool. Enter this:
 
 ```
-rspamadm pw
+# rspamadm pw
 ```
 
 You will be asked to enter a passphrase. The result is a encrypted password.
@@ -130,13 +130,13 @@ systemctl start rspamd
 Then we check if Rspamd answers to requests:
 
 ```
-curl 127.0.0.1:13344
+# curl 127.0.0.1:13344
 ```
 
 The markup of the WebGui should be visible. Then we enter this:
 
 ```
-curl 127.0.0.1:13344/checkv2
+# curl 127.0.0.1:13344/checkv2
 ```
 
 Rspamd dumps some results:
@@ -150,7 +150,7 @@ So far so good.
 Let's see, if our changes we made are really there:
 
 ```
-rspamadm configdump -m
+# rspamadm configdump -m
 ```
 
 You will see a list of enabled and disbaled modules.
@@ -158,7 +158,7 @@ You will see a list of enabled and disbaled modules.
 If you want to see more, we can dump the configuration into a file:
 
 ```
-rspamadm configdump > /etc/rspamd/configdump.txt"
+# rspamadm configdump > /etc/rspamd/configdump.txt"
 ```
 
 At this time, Rspamd is not able to communicate with our SmarterMail-Server. Also the WebGUI isn't available from the outside. The port *11334* is bound to localhost only. We need now a reverse proxy!
