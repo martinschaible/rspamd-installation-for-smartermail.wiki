@@ -8,4 +8,8 @@ This part is very easy. Login to your SmarterMail Server as an administrator, ch
 ✏️ Enter *Learnspam Endpoint*, which is **/learnspam**<br>
 ✏️ Enter *Learnham Endpoint*, which is **/learnham**<br>
 
-Save this configuration 
+Save this configuration.
+
+On the same page hit "Spam Checks". Click " Remote Rspamd" and enalbe Spool Filtering.
+
+:point_right: For testing i don't want that Rspam is able to score spam. I set the *Scoring Factor to 0️⃣.
