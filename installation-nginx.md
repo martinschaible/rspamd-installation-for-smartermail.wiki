@@ -53,3 +53,15 @@ http {
     }
 }
 ```
+
+## Firewall
+
+Firewalls like iptables and nftables allow outgoing traffic for all ports. Rspamd needs to have inbound traffic for _https_.
+
+This is the rule for nftables:
+
+```
+tcp dport http ct state new accept comment "Permit inbound TCP traffic for Rspamd"
+```
+
+Restart your firewall now.
