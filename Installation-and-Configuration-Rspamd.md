@@ -61,3 +61,9 @@ dns {
 }
 ```
  
+We need to change the backend for statistics from *sqlite* to *redis* by creating the file `/etc/rspamd/local.d/classifier-bayes.conf`. Add these settings:
+
+```
+servers = "127.0.0.1";
+backend = "redis";
+```
