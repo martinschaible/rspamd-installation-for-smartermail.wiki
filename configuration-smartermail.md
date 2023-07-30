@@ -10,6 +10,12 @@ This part is very easy. Login to your SmarterMail Server as an administrator, ch
 
 Save this configuration.
 
-On the same page hit "Spam Checks". Click " Remote Rspamd" and enalbe Spool Filtering.
+On the same page hit "Spam Checks". Click " Remote Rspamd" and activate *Enable Spool Filtering*.
 
 :point_right: For testing i don't want that Rspam is able to score spam. I set the *Scoring Factor to 0️⃣.
+
+Then head over the WebGui of Rspamd.
+
+:point_right: Login and click on *History*. You should see the first processed mails!
+
+You should be now very happy 😄 At least, i was. 
