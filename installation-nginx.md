@@ -5,7 +5,7 @@ yum install nginx
 ```
 
 
-
+Create the file `/etc/nginx/conf.d/RspamdProxy.conf` and replace the value _rspamd.netfusion.ch_ with your domain:
 
 ```
 http {
