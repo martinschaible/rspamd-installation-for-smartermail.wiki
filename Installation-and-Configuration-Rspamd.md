@@ -109,7 +109,7 @@ Rspamd talks with the mailserver over the same URL like the WebGUI. Therefore we
 secure_ip = "127.0.0.1, xxx.xxx.xxx.xxx";
 ```
 
-Also *127.0.0.1* needs to be added.
+*127.0.0.1* needs to be added to!
 
 I'm not sure, if this is really needed: I have added the file `/etc/rspamd/local.d/worker-normal.inc` with this setting:
 
@@ -120,5 +120,29 @@ bind_socket = "127.0.0.1:11333";
 Probably this binding is set by default.
 
 ## First Start!
+
+Let's start Rspamd and see, what happens. After starting, check the log file `var/log/rspamd/rspamd.log`. Watchout for any errors.
+
+```
+systemctl start rspamd
+```
+
+Then we check if Rspamd answers to requests:
+
+```
+curl 127.0.0.1:13344
+```
+
+The markup of the WebGui should be visible.
+
+```
+curl 127.0.0.1:13344/checkv2
+```
+
+Rspamd dumps some results:
+
+```
+{"is_skipped":false,"score":0.0,"required_score":100.0,"action":"no action","thresholds":{"reject":100.0,"add header":6.0,"greylist":4.0},"symbols":{},"messages":{},"time_real":0.003437,"milter":{"remove_headers":{"X-Spam":0}}}
+```
 
 
