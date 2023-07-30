@@ -124,7 +124,7 @@ Probably this binding is set by default.
 Let's start Rspamd and see, what happens. After starting, check the log file `var/log/rspamd/rspamd.log`. Watchout for any errors.
 
 ```
-systemctl start rspamd
+# systemctl start rspamd
 ```
 
 Then we check if Rspamd answers to requests:
