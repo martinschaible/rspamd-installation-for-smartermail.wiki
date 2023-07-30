@@ -1,9 +1,28 @@
 ## Installation nginx
 
+Before we install nginx, we need to have a certificate or we use **Let's Encrypt**. I'm to lazy to replace a certificate on yearly base, so i go for Let's Encrypt. We install for that the package _certbot_ with a support packeh for nginx:
+
+```
+yum install certbot python3-certbot-nginx
+```
+
+The client for Let's Encrypt is installed and we are ready to get a SSL certificate:
+
+```
+certbot --nginx -d rspamd.netfusion.ch
+```
+
+Let's install nginx with this:
+
 ```
 yum install nginx
 ```
 
+Allow nginx to start after a reboot of the server:
+
+```
+systemctl enable nginx
+```
 
 Create the file `/etc/nginx/conf.d/RspamdProxy.conf` and replace the value _rspamd.netfusion.ch_ with your domain:
 
@@ -52,6 +71,12 @@ http {
         server_tokens off;
     }
 }
+```
+
+Start nginx now:
+
+```
+systemctl start nginx
 ```
 
 ## Firewall
