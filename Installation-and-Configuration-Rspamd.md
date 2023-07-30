@@ -133,7 +133,7 @@ Then we check if Rspamd answers to requests:
 curl 127.0.0.1:13344
 ```
 
-The markup of the WebGui should be visible.
+The markup of the WebGui should be visible. Then we enter this:
 
 ```
 curl 127.0.0.1:13344/checkv2
@@ -143,6 +143,22 @@ Rspamd dumps some results:
 
 ```
 {"is_skipped":false,"score":0.0,"required_score":100.0,"action":"no action","thresholds":{"reject":100.0,"add header":6.0,"greylist":4.0},"symbols":{},"messages":{},"time_real":0.003437,"milter":{"remove_headers":{"X-Spam":0}}}
+```
+
+So far so good.
+
+Let's see, if our changes we made are really there:
+
+```
+rspamadm configdump -m
+```
+
+You will see a list of enabled and disbaled modules.
+
+If you want to see more, we can dump the configuration into a file:
+
+```
+rspamadm configdump > /etc/rspamd/configdump.txt"
 ```
 
 
