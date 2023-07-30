@@ -5,7 +5,7 @@ Table of contents:
 :link: [Installation of the dependencies](installation-of-the-dependencies)<br>
 :link: [Installation and Configuration Rspamd](installation-and-configuration-rspamd)<br>
 :link: [Installation nginx](installation-nginx)<br>
-:link: [Configuration SmarterMail](configuration-smarterMail)<br>
+:link: [Configuration SmarterMail](configuration-smartermail)<br>
 
 :point_right: My server for Rspamd runs on [AlmaLinux 8](https://almalinux.org/).
 
