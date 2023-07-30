@@ -18,4 +18,4 @@ Then head over the WebGui of Rspamd.
 
 :point_right: Login and click on *History*. You should see the first processed mails!
 
-You should be now very happy 😄 At least, i was. 
+You should be very happy now 😄 At least, i was. 
