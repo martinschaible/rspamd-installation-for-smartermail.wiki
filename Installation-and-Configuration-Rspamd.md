@@ -50,4 +50,14 @@ read_servers = "127.0.0.1:6379";
 write_servers = "127.0.0.1:6379";
 ```
 
+Originally the timeout is set to one second and the numbers of sockets is set to 16.
+We are increasing the values by creating the file `/etc/rspamd/local.d/options.conf`:
+
+```
+dns {
+    timeout = 10s;
+    sockets = 32;
+    retransmits = 5;
+}
+```
  
