@@ -88,4 +88,17 @@ Add this line:
 enabled = false;
 ```
 
+Also the module *RBL* could be disabled, but it makes sense to let it active to see, how it they are and how the score works.
+
+Now the password for accessing the WebGui must be set. This will be done on the shell with the commandline administration tool. Enter this:
+
+```
+rspamadm pw
+```
+
+You will be asked to enter a passphrase. The result is a encrypted password. Create the file `/etc/rspamd/local.d/worker-controller.inc` and enter the password:
+
+```
+password = "$1$jhicbyeuiktgikkks7in6mecr5bycmok$boniuegw5zfc77pfbqf14bjdxmzd3yajnngwdekzwhjk1daqjixb";
+```
 
