@@ -52,7 +52,10 @@ Rspamd uses DNS requests very heavy. A local recursive resolver is needed. Let's
 
 
 ### Links
-* [EPEL Release](https://docs.fedoraproject.org/en-US/epel/)
-* [Redis](https://redis.io)
-* [How to Install Redis on AlmaLinux 8](https://dev.to/inneutroncloud/how-to-install-redis-on-almalinux-8-52k)
-* [Unbound](https://nlnetlabs.nl/projects/unbound/about/)
+:link: [EPEL Release](https://docs.fedoraproject.org/en-US/epel/)
+
+:link: [Redis](https://redis.io)
+
+:link: [How to Install Redis on AlmaLinux 8](https://dev.to/inneutroncloud/how-to-install-redis-on-almalinux-8-52k)
+
+:link: [Unbound](https://nlnetlabs.nl/projects/unbound/about/)
