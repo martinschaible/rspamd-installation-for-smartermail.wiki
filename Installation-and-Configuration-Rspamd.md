@@ -161,4 +161,4 @@ If you want to see more, we can dump the configuration into a file:
 rspamadm configdump > /etc/rspamd/configdump.txt"
 ```
 
-
+At this time, Rspamd is not able to communicate with our SmarterMail-Server. Also the WebGUi isn't available from the outside. The port *11334* is bound to localhost only. We need now a reverse proxy!
