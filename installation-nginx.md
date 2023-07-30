@@ -72,7 +72,7 @@ Start nginx now:
 We need to have a certificate or we use **Let's Encrypt**. I'm to lazy to replace a certificate on yearly base, so i go for Let's Encrypt. We install for that the package _certbot_ with a support packeh for nginx:
 
 ```
-yum install certbot python3-certbot-nginx
+# yum install certbot python3-certbot-nginx
 ```
 
 The client for Let's Encrypt is installed and we are ready to get a SSL certificate:
