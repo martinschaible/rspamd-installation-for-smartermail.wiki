@@ -3,3 +3,53 @@
 ```
 yum install nginx
 ```
+
+
+
+
+```
+http {
+    include       mime.types;
+    default_type  text/plain;
+
+    sendfile  on;
+    tcp_nopush   on;
+    tcp_nodelay on;
+
+    gzip  on;
+
+    server {
+        listen 443 ssl;
+        add_header Strict-Transport-Security "max-age=31536000; includeSubdomains";
+        add_header X-Content-Type-Options nosniff;
+        add_header X-Frame-Options SAMEORIGIN;
+        add_header X-XSS-Protection "1; mode=block";
+
+        include ssl.conf;
+        ssl_certificate /etc/letsencrypt/live/rspamd.netfusion.ch/fullchain.pem;
+        ssl_trusted_certificate /etc/letsencrypt/live/rspamd.netfusion.ch/fullchain.pem;
+        ssl_certificate_key /etc/letsencrypt/live/rspamd.netfusion.ch/privkey.pem;
+
+        server_name rspamd.netfusion.ch;
+        location / {
+            root /usr/share/rspamd/www/;
+            try_files $uri @proxy;
+        }
+        location @proxy {
+                proxy_pass  http://127.0.0.1:11334;
+                proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+                proxy_set_header Host $http_host;
+        }
+        ssl on;
+        ssl_protocols TLSv1.2 TLSv1.3;
+
+        ssl_ciphers ECDHE-ECDSA-AES128-GCM-SHA256:ECDHE-RSA-AES128-GCM-SHA256:ECDHE-ECDSA-AES256-GCM-SHA384:ECDHE-RSA-AES256-GCM-SHA384:ECDHE-ECDSA-CHACHA20-POLY1305:ECDHE-RSA-CHACHA20-POLY1305;
+        ssl_prefer_server_ciphers on;
+        ssl_session_cache shared:TLS:10m;
+        ssl_session_timeout 1d;
+        ssl_stapling on;
+        ssl_stapling_verify on;
+        server_tokens off;
+    }
+}
+```
