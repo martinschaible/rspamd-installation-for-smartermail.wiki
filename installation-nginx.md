@@ -3,13 +3,13 @@
 Let's install nginx with this:
 
 ```
-yum install nginx
+# yum install nginx
 ```
 
 Allow nginx to start after a reboot of the server:
 
 ```
-systemctl enable nginx
+# systemctl enable nginx
 ```
 
 Create the file `/etc/nginx/conf.d/RspamdProxy.conf` and replace the value _rspamd.netfusion.ch_ with your domain:
@@ -64,7 +64,7 @@ http {
 Start nginx now:
 
 ```
-systemctl start nginx
+# systemctl start nginx
 ```
 
 ## Certificate
@@ -78,8 +78,9 @@ yum install certbot python3-certbot-nginx
 The client for Let's Encrypt is installed and we are ready to get a SSL certificate:
 
 ```
-certbot --nginx -d rspamd.netfusion.ch
+# certbot --nginx -d rspamd.netfusion.ch
 ```
+
 ## Firewall
 
 Firewalls like iptables and nftables allow outgoing traffic for all ports. Rspamd needs to have inbound traffic for _https_.
