@@ -73,3 +73,19 @@ Rspamd rejects mails after reaching a score of 15. I think, that rejecting mails
 ```
 reject = 100;
 ```
+
+SmarterMail is probably in charge for dealing with *Greylisting*, *DMARC* and *DKIM*.
+These services can be disabled in Rspamd by adding these new files:
+
+* `/etc/rspamd/local.d/greylist.conf`
+* `/etc/rspamd/local.d/dkim.conf`
+* `/etc/rspamd/local.d/dkim_signing.conf`
+* `/etc/rspamd/local.d/dmarc.conf`
+
+Add this line:
+
+```
+enabled = false;
+```
+
+
