@@ -23,6 +23,10 @@ The product should start at startup of the server:
 systemctl enable rspamd
 ```
 
+:point_up: Rspamd is ready now to startup. First will will apply a valid configuration.
+
+## Configuration Rspamd
+
 Rspamd lives in the following directories:
 
 :file_folder: /etc/rspamd/local.d<br>
