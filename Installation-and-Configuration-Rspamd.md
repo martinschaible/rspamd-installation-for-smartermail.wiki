@@ -96,9 +96,29 @@ Now the password for accessing the WebGui must be set. This will be done on the 
 rspamadm pw
 ```
 
-You will be asked to enter a passphrase. The result is a encrypted password. Create the file `/etc/rspamd/local.d/worker-controller.inc` and enter the password:
+You will be asked to enter a passphrase. The result is a encrypted password.
+Create the file `/etc/rspamd/local.d/worker-controller.inc` and enter the password:
 
 ```
 password = "$1$jhicbyeuiktgikkks7in6mecr5bycmok$boniuegw5zfc77pfbqf14bjdxmzd3yajnngwdekzwhjk1daqjixb";
 ```
+
+Rspamd talks with the mailserver over the same URL like the WebGUI. Therefore we have add the IP address of the mail server as secure IP address to the file `/etc/rspamd/local.d/worker-controller.inc`:
+
+```
+secure_ip = "127.0.0.1, xxx.xxx.xxx.xxx";
+```
+
+Also *127.0.0.1* needs to be added.
+
+I'm not sure, if this is really needed: I have added the file `/etc/rspamd/local.d/worker-normal.inc` with this setting:
+
+```
+bind_socket = "127.0.0.1:11333";
+```
+
+Probably this binding is set by default.
+
+## First Start!
+
 
