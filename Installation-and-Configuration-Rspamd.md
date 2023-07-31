@@ -121,7 +121,8 @@ Probably this binding is set by default.
 
 ## First Start!
 
-Let's start Rspamd and see, what happens. After starting, check the log file `var/log/rspamd/rspamd.log`. Watchout for any errors.
+Let's start Rspamd and see what happens.<br>
+:arrow_right: After starting, check the log file `var/log/rspamd/rspamd.log`. Watchout for any errors.
 
 ```
 # systemctl start rspamd
