@@ -76,7 +76,7 @@ The client for Let's Encrypt is installed and we are ready to get a SSL certific
 # certbot --nginx -d rspamd.netfusion.ch
 ```
 
-The cerbot will aks you for the domain name and a email address. Then the certificate will be generated and the coonfiguration file will also be updated.
+The cerbot will aks you for the domain name and a email address. Then the certificate will be generated and the configuration file will also be updated.
 
 ## Firewall
 
