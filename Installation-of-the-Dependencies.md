@@ -48,8 +48,8 @@ Rspamd uses DNS requests very heavy. A local recursive resolver is needed. Let's
 # yum install unbound
 ```
 
-:bell: The configuration needs to be done. At the moment i don't use unbound.
-➡️ This article will be finished soon.
+:bell: The configuration needs to be done. At the moment i don't use unbound.<br>
+:arrow_right: This article will be finished soon.
 
 
 ### Links
