@@ -7,6 +7,7 @@ Table of contents:
 :link: [Installation nginx](installation-nginx)<br>
 :link: [Configuration SmarterMail](configuration-smartermail)<br>
 :link: [Monitoring Rspamd](monitoring-rspamd)<br>
+:link: [Backup Rspamd](backup-rspamd)<br>
 
 :point_right: My server for Rspamd runs on [AlmaLinux 8](https://almalinux.org/).
 
