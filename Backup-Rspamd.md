@@ -3,5 +3,5 @@
 Ensure to include the following in your backups:
 
 :file_folder: Configuration files in /etc/rspamd/local.d<br>
-:file_folder :Configuration files in /etc/rspamd/override.d<br>
-:file_folder :Configuration files in /etc/nginx/conf.d/<br>
+:file_folder: Configuration files in /etc/rspamd/override.d<br>
+:file_folder: Configuration files in /etc/nginx/conf.d/<br>
