@@ -84,6 +84,7 @@ The client for Let's Encrypt is installed and we are ready to get a SSL certific
 ## Firewall
 
 Firewalls like iptables and nftables allow outgoing traffic for all ports.
+
 * The client for Let's Encrypt needs to have inbound traffic for _http_. 
 * Rspamd needs to have inbound traffic for _https_.
 
