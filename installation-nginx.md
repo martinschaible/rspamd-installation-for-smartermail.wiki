@@ -12,6 +12,8 @@ Allow nginx to start after a reboot of the server:
 # systemctl enable nginx
 ```
 
+We need a configuration file for a reverse proxy. I created the file partially by using content from the example of the [Rspamd Documentation](https://rspamd.com/doc/quickstart.html#setting-up-the-webui). Then the *Certbot* added his configuration to the file.
+ 
 Create the file `/etc/nginx/conf.d/RspamdProxy.conf` and replace the value _rspamd.netfusion.ch_ with your domain:
 
 ```
