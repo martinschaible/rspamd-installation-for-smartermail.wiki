@@ -23,7 +23,7 @@ The product should start at startup of the server:
 # systemctl enable rspamd
 ```
 
-:point_up: Rspamd is ready now to startup. First will will apply a valid configuration.
+:point_up: Rspamd is ready now to startup. First we have to apply a valid configuration.
 
 ## Directories
 
