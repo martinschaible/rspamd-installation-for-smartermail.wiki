@@ -41,7 +41,7 @@ Rspamd lives in the following directories:
 
 Rspamd offers a cool system to apply changes by extending existing configuration files.
 
-Btw: Rspamd saves **scores** for certain symbols, which we can change in the WebGUI under "Symbols" in the file `/var/lib/rspamd/rspamd_dynamic'.
+Btw: Rspamd saves **scores** for certain symbols, which we can change in the WebGUI under "Symbols" in the file `/var/lib/rspamd/rspamd_dynamic`.
 
 ## Configuration Rspamd
 
