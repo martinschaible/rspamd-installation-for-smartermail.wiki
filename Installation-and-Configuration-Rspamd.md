@@ -13,14 +13,14 @@ For AlmaLinux 8 we continue with this:
 Then we update the system and the installation can be started:
 
 ```
-# yum update
-# yum install rspamd
+dnf update
+dnf install rspamd
 ```
 
 The product should start at startup of the server:
 
 ```
-# systemctl enable rspamd
+systemctl enable rspamd
 ```
 
 :point_up: Rspamd is ready now to startup. First we have to apply a valid configuration.
@@ -128,7 +128,7 @@ Let's start Rspamd and see what happens.<br>
 :arrow_right: After starting, check the log file `var/log/rspamd/rspamd.log`. Watchout for any errors.
 
 ```
-# systemctl start rspamd
+systemctl start rspamd
 ```
 
 Then we check if Rspamd answers to requests:
@@ -140,7 +140,7 @@ Then we check if Rspamd answers to requests:
 The markup of the WebGui should be visible. Then we enter this:
 
 ```
-# curl 127.0.0.1:13344/checkv2
+curl 127.0.0.1:13344/checkv2
 ```
 
 Rspamd dumps some results:
@@ -154,7 +154,7 @@ So far so good.
 Let's see, if our changes we made are really there:
 
 ```
-# rspamadm configdump -m
+rspamadm configdump -m
 ```
 
 You will see a list of enabled and disbaled modules.
@@ -162,7 +162,7 @@ You will see a list of enabled and disbaled modules.
 If you want to see more, we can dump the configuration into a file:
 
 ```
-# rspamadm configdump > /etc/rspamd/configdump.txt"
+rspamadm configdump > /etc/rspamd/configdump.txt"
 ```
 
 At this time, Rspamd is not able to communicate with our SmarterMail-Server. Also the WebGUI isn't available from the outside. The port *11334* is bound to localhost only. We need now a reverse proxy!
