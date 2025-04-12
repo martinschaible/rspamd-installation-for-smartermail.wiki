@@ -134,7 +134,7 @@ systemctl start rspamd
 Then we check if Rspamd answers to requests:
 
 ```
-# curl 127.0.0.1:13344
+curl 127.0.0.1:13344
 ```
 
 The markup of the WebGui should be visible. Then we enter this:
