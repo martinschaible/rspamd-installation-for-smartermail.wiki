@@ -3,8 +3,8 @@
 After i created a brand new server, i update all packages and the EPEL Release needs to be installed:
 
 ```
-# yum update
-# yum install epel-release
+dnf update
+dnf install epel-release
 ```
 
 ## Redis
@@ -12,13 +12,13 @@ After i created a brand new server, i update all packages and the EPEL Release n
 Rspamd uses **Redis** as a storage for non-volatile data. Let's install Redis now:
 
 ```  
-# yum install redis
+dnf install redis
 ```
 
 Redis must start automatically after a system start:
 
 ```
-# systemctl enable redis
+systemctl enable redis
 ```
 
 The general setting `supervised` needs to be changed from `no` to `systemd`. The can be changed in the file `/etc/redis.conf`.
@@ -30,14 +30,14 @@ supervised systemd
 Let's now start Redis and check the status:
 
 ```
-# systemctl start redis
-# systemctl status redis
+systemctl start redis
+systemctl status redis
 ```
 
 Finally ping should answer us with a nice PONG:
 
 ```
-# redis-cli ping
+redis-cli ping
 ```
 
 ## DNS Resolver Unbound
@@ -45,7 +45,7 @@ Finally ping should answer us with a nice PONG:
 Rspamd uses DNS requests very heavy. A local recursive resolver is needed. Let's install Unbound now:
 
 ```  
-# yum install unbound
+yum install unbound
 ```
 
 :bell: The configuration needs to be done. At the moment i don't use unbound.<br>
