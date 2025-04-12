@@ -6,8 +6,8 @@ First we need to download the product. Depending the OS you use, this page shoul
 For AlmaLinux 8 we continue with this:
 
 ```
-# curl https://rspamd.com/rpm-stable/centos-8/rspamd.repo > /etc/yum.repos.d/rspamd.repo
-# rpm --import https://rspamd.com/rpm-stable/gpg.key
+curl https://rspamd.com/rpm-stable/centos-8/rspamd.repo > /etc/yum.repos.d/rspamd.repo
+rpm --import https://rspamd.com/rpm-stable/gpg.key
 ```
 
 Then we update the system and the installation can be started:
