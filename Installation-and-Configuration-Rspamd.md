@@ -96,7 +96,7 @@ Also the module *RBL* could be disabled, but it makes sense to let it active to 
 Now the password for accessing the WebGui must be set. This will be done on the shell with the commandline administration tool. Enter this:
 
 ```
-# rspamadm pw
+rspamadm pw
 ```
 
 You will be asked to enter a passphrase. The result is a encrypted password.
