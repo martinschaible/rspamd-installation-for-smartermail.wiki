@@ -3,13 +3,13 @@
 Let's install nginx with this:
 
 ```
-# yum install nginx
+dnf install nginx
 ```
 
 Allow nginx to start after a reboot of the server:
 
 ```
-# systemctl enable nginx
+systemctl enable nginx
 ```
 
 We need a configuration file for a reverse proxy. I created the file partially by using content from the example of the [Rspamd Documentation](https://rspamd.com/doc/quickstart.html#setting-up-the-webui). Then the *Certbot* added his configuration to the file.
@@ -59,7 +59,7 @@ server {
 Start nginx now:
 
 ```
-# systemctl start nginx
+systemctl start nginx
 ```
 
 ## Certificate
@@ -67,13 +67,13 @@ Start nginx now:
 We need to have a certificate or we use **Let's Encrypt**. I'm to lazy to replace a certificate on yearly base, so i go for Let's Encrypt. We install for that the package _certbot_ with a support packeh for nginx:
 
 ```
-# yum install certbot python3-certbot-nginx
+dnf install certbot python3-certbot-nginx
 ```
 
 The client for Let's Encrypt is installed and we are ready to get a SSL certificate:
 
 ```
-# certbot --nginx -d rspamd.netfusion.ch
+certbot --nginx -d rspamd.netfusion.ch
 ```
 
 The cerbot will aks you for the domain name and a email address. Then the certificate will be generated and the configuration file will also be updated.
