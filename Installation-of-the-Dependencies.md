@@ -48,9 +48,7 @@ Rspamd uses DNS requests very heavy. A local recursive resolver is needed. Let's
 yum install unbound
 ```
 
-:bell: The configuration needs to be done. At the moment i don't use unbound.<br>
-:arrow_right: This article will be finished soon.
-
+:bell: At the moment I am not using *unbound* and therefore this section remains incomplete.<br>
 
 ### Links
 :link: [EPEL Release](https://docs.fedoraproject.org/en-US/epel/)<br>
