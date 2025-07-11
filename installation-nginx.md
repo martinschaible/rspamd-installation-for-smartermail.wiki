@@ -1,5 +1,7 @@
 ## Installation nginx and Certbot
 
+The website needs to have a valid certificate or we use **Let's Encrypt**. I'm to lazy to replace a certificate on yearly base, so i go for Let's Encrypt which is managed by Certbot.
+
 Let's install nginx and Certbot with this:
 
 ```
@@ -64,19 +66,13 @@ systemctl start nginx
 ```
 
 ## Certificate
-
-We need to have a certificate or we use **Let's Encrypt**. I'm to lazy to replace a certificate on yearly base, so i go for Let's Encrypt. We install for that the package _certbot_ with a support packeh for nginx:
-
-```
-```
-
-The client for Let's Encrypt is installed and we are ready to get a SSL certificate:
+We are ready to get a SSL certificate:
 
 ```
 certbot --nginx -d rspamd.netfusion.ch
 ```
 
-The cerbot will aks you for the domain name and a email address. Then the certificate will be generated and the configuration file will also be updated.
+Certbot will ask you for the domain name and a email address. Then the certificate will be generated and the configuration file will also be updated.
 
 ## Firewall
 
