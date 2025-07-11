@@ -1,9 +1,10 @@
-## Installation nginx
+## Installation nginx and Certbot
 
-Let's install nginx with this:
+Let's install nginx and Certbot with this:
 
 ```
 dnf install nginx
+dnf install certbot python3-certbot-nginx
 ```
 
 Allow nginx to start after a reboot of the server:
@@ -67,7 +68,6 @@ systemctl start nginx
 We need to have a certificate or we use **Let's Encrypt**. I'm to lazy to replace a certificate on yearly base, so i go for Let's Encrypt. We install for that the package _certbot_ with a support packeh for nginx:
 
 ```
-dnf install certbot python3-certbot-nginx
 ```
 
 The client for Let's Encrypt is installed and we are ready to get a SSL certificate:
@@ -85,7 +85,7 @@ Firewalls like iptables and nftables allow outgoing traffic for all ports.
 * The client for Let's Encrypt needs to have inbound traffic for _http_. 
 * Rspamd needs to have inbound traffic for _https_.
 
-This is the rule for nftables:
+This is the rule for *nftables*:
 
 ```
 tcp dport {http, https} ct state new accept comment "Permit inbound TCP traffic for Rspamd"
