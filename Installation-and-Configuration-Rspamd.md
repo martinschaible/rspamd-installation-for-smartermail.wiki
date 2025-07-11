@@ -10,6 +10,8 @@ curl https://rspamd.com/rpm-stable/centos-8/rspamd.repo > /etc/yum.repos.d/rspam
 rpm --import https://rspamd.com/rpm-stable/gpg.key
 ```
 
+**AlmaLinux 10 is not supported at the moment.**
+
 Then we update the system and the installation can be started:
 
 ```
