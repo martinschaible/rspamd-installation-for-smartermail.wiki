@@ -87,7 +87,7 @@ These services can be disabled in Rspamd by adding these new files:
 * `/etc/rspamd/local.d/dkim_signing.conf`
 * `/etc/rspamd/local.d/dmarc.conf`
 
-Add this line:
+Add this line to each file::
 
 ```
 enabled = false;
