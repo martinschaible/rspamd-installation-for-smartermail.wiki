@@ -65,7 +65,7 @@ backend = "redis";
 Rspamd rejects mails after reaching a score of 15. I think, that rejecting mails is a very bad idea and can cause legal problems. Therefore i have set the score to a very high value by creating the file `/etc/rspamd/local.d/actions.conf`:
 
 ```
-reject = 100;
+reject = 500;
 ```
 
 SmarterMail is probably in charge for dealing with *Greylisting*, *DMARC* and *DKIM*.
