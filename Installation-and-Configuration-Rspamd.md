@@ -34,24 +34,6 @@ systemctl enable rspamd
 
 :point_up: Before we start Rspamd for the first time, we need to provide a suitable configuration.
 
-## Directories
-
-Rspamd lives in the following directories:
-
-:file_folder: /etc/rspamd/local.d<br>
-:file_folder: /etc/rspamd/maps.d<br>
-:file_folder: /etc/rspamd/modules.d<br>
-:file_folder: /etc/rspamd/override.d<br>
-:file_folder: /etc/rspamd/scores.d<br>
-:file_folder: /usr/share/rspamd<br>
-:file_folder: /var/lib/rspamd<br>
-
-:heavy_exclamation_mark: We *only* change files in the folders `/etc/rspamd/local.d` and `/etc/rspamd/override.d`:heavy_exclamation_mark:
-
-Rspamd offers a cool system to apply changes by extending existing configuration files.
-
-Btw: Rspamd saves **scores** for certain symbols, which we can change in the WebGUI under "Symbols" in the file `/var/lib/rspamd/rspamd_dynamic`.
-
 ## Configuration Rspamd
 
 After starting Rspamd, i had many errors related to Redis in the log. Replacing `localhost` with `127.0.0.1` did help.
@@ -130,6 +112,24 @@ bind_socket = "127.0.0.1:11333";
 ```
 
 Probably this binding is set by default.
+
+## Directories
+
+Rspamd lives in the following directories:
+
+:file_folder: /etc/rspamd/local.d<br>
+:file_folder: /etc/rspamd/maps.d<br>
+:file_folder: /etc/rspamd/modules.d<br>
+:file_folder: /etc/rspamd/override.d<br>
+:file_folder: /etc/rspamd/scores.d<br>
+:file_folder: /usr/share/rspamd<br>
+:file_folder: /var/lib/rspamd<br>
+
+:heavy_exclamation_mark: We *only* change files in the folders `/etc/rspamd/local.d` and `/etc/rspamd/override.d`:heavy_exclamation_mark:
+
+Rspamd offers a cool system to apply changes by extending existing configuration files.
+
+Btw: Rspamd saves **scores** for certain symbols, which we can change in the WebGUI under "Symbols" in the file `/var/lib/rspamd/rspamd_dynamic`.
 
 ## First Start!
 
