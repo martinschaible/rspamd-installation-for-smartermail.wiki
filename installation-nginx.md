@@ -2,7 +2,7 @@
 
 The website needs to have a valid certificate or we use **Let's Encrypt**. I'm to lazy to replace a certificate on yearly base, so i go for Let's Encrypt which is managed by Certbot.
 
-Let's install nginx and Certbot with this:
+Let's install **nginx** and **Certbot** with this:
 
 ```
 dnf install nginx
@@ -81,10 +81,14 @@ Firewalls like iptables and nftables allow outgoing traffic for all ports.
 * The client for Let's Encrypt needs to have inbound traffic for _http_. 
 * Rspamd needs to have inbound traffic for _https_.
 
-This is the rule for *nftables*:
+This is the rule for **nftables** that must be entered into the configuration file:
 
 ```
 tcp dport {http, https} ct state new accept comment "Permit inbound TCP traffic for Rspamd"
 ```
 
-Restart your firewall now.
+The adjusted rule set must now be imported into the firewall:
+
+```
+nft -f /etc/nftables/main.nft`
+```
