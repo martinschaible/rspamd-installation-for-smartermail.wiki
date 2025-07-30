@@ -10,11 +10,17 @@ This part is very easy. Login to your SmarterMail Server as an administrator, ch
 
 Save this configuration.
 
-On the same page hit "Spam Checks". Click " Remote Rspamd" and activate *Enable Spool Filtering*.
+On the same page hit "Spam Checks" and click " Remote Rspamd"
+✏️ Activate *Enable Spool Filtering*.
+✏️ Set the Scoring Factor to *1.7*
+✏️ Set the Client Timeout to *90* seconds.
 
-:point_right: For testing i don't want that Rspam is able to score spam. I set the *Scoring Factor to 0️⃣.
+Save this configuration.
 
-Then head over the WebGui of Rspamd.
+:point_right: Rspamd marks an email as spam starting at 6 points. SmarterMail, however, only marks it as spam starting at 10 points. The scoring factor perfectly balances this.
+:point_right: For initial testing, it makes sense to set the scoring factor to 0️⃣. This prevents emails from being marked as spam.
+
+Then head over the UI of Rspamd.
 
 :point_right: Login and click on *History*. You should see the first processed mails!
 
