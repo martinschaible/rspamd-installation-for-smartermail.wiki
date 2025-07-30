@@ -17,7 +17,7 @@ On the same page hit "Spam Checks" and click " Remote Rspamd"
 
 Save this configuration.
 
-:point_right: Rspamd marks an email as spam starting at 6 points. SmarterMail, however, only marks it as spam starting at 10 points. The scoring factor perfectly balances this.
+:point_right: Rspamd marks an email as spam starting at 6 points. SmarterMail, however, only marks it as spam starting at 10 points. The scoring factor perfectly balances this.<br>
 :point_right: For initial testing, it makes sense to set the scoring factor to 0️⃣. This prevents emails from being marked as spam.
 
 Then head over the UI of Rspamd.
