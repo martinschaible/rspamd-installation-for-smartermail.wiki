@@ -11,9 +11,9 @@ This part is very easy. Login to your SmarterMail Server as an administrator, ch
 Save this configuration.
 
 On the same page hit "Spam Checks" and click " Remote Rspamd"
-✏️ Activate *Enable Spool Filtering*.
-✏️ Set the Scoring Factor to *1.7*
-✏️ Set the Client Timeout to *90* seconds.
+✏️ Activate *Enable Spool Filtering*.<br>
+✏️ Set the Scoring Factor to *1.7*<br>
+✏️ Set the Client Timeout to *90* seconds.<br>
 
 Save this configuration.
 
