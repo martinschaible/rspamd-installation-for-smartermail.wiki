@@ -1,1 +1,0 @@
-# SmarterMail or RSpamd?
