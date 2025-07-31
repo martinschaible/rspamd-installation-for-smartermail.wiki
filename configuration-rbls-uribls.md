@@ -1,4 +1,6 @@
-## Configuration RBLSs
+## Configuration RBLs
+
+**RBLs installed by SmarterMail**
 
 | Name        | Host | IP Address | Weight | URL |
 |-------------|------|------------|--------|-----|
@@ -11,13 +13,18 @@
 | Surriel | psbl.surriel.com | 127.0.0.2 | 10 | https://psbl.org |
 | Truncate | truncate.gbudb.net | 127.0.0.2 | 5 | http://gbudb.com/truncate/index.jsp |
 | UCEProtect Level 1 | dnsbl-1.uceprotect.net | * | 5 | https://www.uceprotect.net |
-| UCEProtect Level 2 | dnsbl-2.uceprotect.net | * | 10 | https://www.uceprotect.net  |
+| UCEProtect Level 2 | dnsbl-2.uceprotect.net | * | 5 (10) | https://www.uceprotect.net  |
+
+**Additional RBLs**
+
+| Name        | Host | IP Address | Weight | URL |
+|-------------|------|------------|--------|-----|
 | |  | 127.0.0.2 | 5 |  |
 | |  | 127.0.0.2 | 5 |  |
 | |  | 127.0.0.2 | 5 |  |
 | |  | 127.0.0.2 | 5 |  |
-| |  | 127.0.0.2 | 5 |  |
-| |  | 127.0.0.2 | 5 |  |
+| SpamRats | spam.spamrats.com | 127.0.0.2 | 4 | https://spamrats.com |
+| SWINOG | dnsrbl.swinog.ch | 127.0.0.3 | 5 | https://antispam.imp.ch |
 
 ## Configuration URIBLs
 
