@@ -1,4 +1,4 @@
-## Configuration RBLSs and URIBLs
+## Configuration RBLSs
 
 | Name        | Host | IP Address | Weight | URL |
 |-------------|------|------------|--------|-----|
@@ -16,5 +16,12 @@
 | |  | 127.0.0.2 | 5 |  |
 | |  | 127.0.0.2 | 5 |  |
 | |  | 127.0.0.2 | 5 |  |
+| |  | 127.0.0.2 | 5 |  |
+| |  | 127.0.0.2 | 5 |  |
+
+## Configuration URIBLs
+
+| Name        | Host | IP Address | Weight | URL |
+|-------------|------|------------|--------|-----|
 | |  | 127.0.0.2 | 5 |  |
 | |  | 127.0.0.2 | 5 |  |
