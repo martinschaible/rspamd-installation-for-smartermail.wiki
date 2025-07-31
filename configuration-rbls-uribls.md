@@ -23,5 +23,6 @@
 
 | Name        | Host | IP Address | Weight | URL |
 |-------------|------|------------|--------|-----|
-| |  | 127.0.0.2 | 5 |  |
-| |  | 127.0.0.2 | 5 |  |
+| SEM-URI | uribl.spameatingmonkey.net | 127.0.0.2 | 5 - 15 |  |
+| URIBL Black | multi.uribl.com | 127.0.0.2<br>127.0.0.4<br>127.0.0.8 | 15<br>5<br>10 |  |
+
