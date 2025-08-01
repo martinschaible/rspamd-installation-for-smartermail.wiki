@@ -19,6 +19,19 @@ curl https://rspamd.com/rpm-stable/centos-9/rspamd.repo > /etc/yum.repos.d/rspam
 rpm --import https://rspamd.com/rpm-stable/gpg.key
 ```
 
+This is the content of the file `/etc/yum.repos.d/rspamd.repo`:
+
+```
+[rspamd]
+name=Rspamd stable repository
+baseurl=http://rspamd.com/rpm-stable/centos-9/$basearch
+enabled=1
+gpgcheck=1
+repo_gpgcheck=1
+gpgkey=http://rspamd.com/rpm/rspamd.asc
+```
+
+
 Now we update the system and the installation can be started:
 
 ```
