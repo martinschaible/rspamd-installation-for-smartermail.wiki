@@ -33,3 +33,5 @@
 | SEM-URI | uribl.spameatingmonkey.net | 127.0.0.2 | 5 - 15 |  |
 | URIBL Black | multi.uribl.com | 127.0.0.2<br>127.0.0.4<br>127.0.0.8 | 15<br>5<br>10 |  |
 
+### Links
+:link: [Blacklist Performance Monitor](https://www.intra2net.com/de/support/antispam/index.php_sort=accuracy_order=desc.html)
