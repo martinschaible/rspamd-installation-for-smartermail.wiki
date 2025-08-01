@@ -23,7 +23,7 @@
 | |  | 127.0.0.2 | 5 |  |
 | |  | 127.0.0.2 | 5 |  |
 | |  | 127.0.0.2 | 5 |  |
-| SpamRats | spam.spamrats.com | 127.0.0.2 | 4 | https://spamrats.com |
+| SpamRats All | all.spamrats.com | 127.0.0.2 | 5 | https://spamrats.com |
 | SWINOG | dnsrbl.swinog.ch | 127.0.0.3 | 5 | https://antispam.imp.ch |
 
 ## Configuration URIBLs
