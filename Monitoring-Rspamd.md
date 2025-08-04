@@ -1,5 +1,3 @@
-## Monitoring Rspamd
-
 What happens, if Rspamd fails? Probably the spool folder from SmarterMail will overflow.
 
 Our monitoring software checks already the number of files in the spool folder of SmarterMail.
