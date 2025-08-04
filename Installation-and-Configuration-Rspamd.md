@@ -81,22 +81,6 @@ Rspamd rejects mails after reaching a score of 15. I think, that rejecting mails
 reject = 500;
 ```
 
-SmarterMail is probably in charge for dealing with *Greylisting*, *DMARC* and *DKIM*.
-These services can be disabled in Rspamd by adding these new files:
-
-* `/etc/rspamd/local.d/greylist.conf`
-* `/etc/rspamd/local.d/dkim.conf`
-* `/etc/rspamd/local.d/dkim_signing.conf`
-* `/etc/rspamd/local.d/dmarc.conf`
-
-Add this line to each file::
-
-```
-enabled = false;
-```
-
-Also the module *RBL* could be disabled, but it makes sense to let it active to see, how it they are and how the score works.
-
 Now the password for accessing the WebGui must be set. This will be done on the shell with the commandline administration tool. Enter this:
 
 ```
