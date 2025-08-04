@@ -1,5 +1,6 @@
 Some spam checks can be performed by Rspamd and SmarterMail. We now need to decide who will handle which tasks.<br>
 The checks affected are:
+* Greylisting
 * DKIM
 * Reverse DNS
 * SPF
@@ -7,6 +8,22 @@ The checks affected are:
 * RBLs and URIBLs
 
 After two years of use, I've decided to have SmarterMail perform the above-mentioned checks.
+
+## 
+
+SmarterMail is probably in charge for dealing with *Greylisting*, *DMARC* and *DKIM*.
+These services can be disabled in Rspamd by adding these new files:
+
+* `/etc/rspamd/local.d/greylist.conf`
+* `/etc/rspamd/local.d/dkim.conf`
+* `/etc/rspamd/local.d/dkim_signing.conf`
+* `/etc/rspamd/local.d/dmarc.conf`
+
+Add this line to each file::
+
+```
+enabled = false;
+```
 
 ## Configuration RBLs
 
