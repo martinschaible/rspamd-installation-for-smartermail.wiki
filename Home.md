@@ -4,7 +4,7 @@ Table of contents:
 
 :link: [Installation of the dependencies](installation-of-the-dependencies)<br>
 :link: [Installation and Configuration Rspamd](installation-and-configuration-rspamd)<br>
-:link: [Installation nginx](installation-nginx)<br>
+:link: [Installation nginx and Certbot](installation-nginx-and-certbot)<br>
 :link: [Configuration SmarterMail](configuration-smartermail)<br>
 :link: [Spam Settings SmarterMail versus Rspamd](spam-settings-smarterMail-versus-rspamd)<br>
 :link: [Monitoring Rspamd](monitoring-rspamd)<br>
