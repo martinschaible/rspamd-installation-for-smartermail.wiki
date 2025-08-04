@@ -1,5 +1,3 @@
-## Backup Rspamd
-
 Ensure to include the following in your backups:
 
 :file_folder: Main configuration directory /etc/rspamd<br>
