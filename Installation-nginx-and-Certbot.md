@@ -90,3 +90,6 @@ The adjusted rule set must now be imported into the firewall:
 ```
 nft -f /etc/nftables/main.nft`
 ```
+
+Now SmarterMail must be configured to use Rspamd:<br>
+:link: [Configuration SmarterMail](confugration-smartermail)
