@@ -23,3 +23,6 @@ Then head over the UI of Rspamd.
 :point_right: Login and click on *History*. You should see the first processed mails!
 
 You should be very happy now 😄 At least, i was. 
+
+We're almost done. Finally, there's one more important task ahead. Spam settings need to be configured in SmarterMail or Rspamd. This depends on your choice.:<br>
+:link: [Spam Settings SmarterMail versus Rspamd](spam-settings-smarterMail-versus-rspamd)
