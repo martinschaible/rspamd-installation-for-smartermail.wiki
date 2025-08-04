@@ -1,3 +1,13 @@
+Some spam checks can be performed by Rspamd and SmarterMail. We now need to decide who will handle which tasks.<br>
+The checks affected are:
+* DKIM
+* Reverse DNS
+* SPF
+* Null Sender
+* RBLs and URIBLs
+
+After two years of use, I've decided to have SmarterMail perform the above-mentioned checks.
+
 ## Configuration RBLs
 
 **RBLs installed by SmarterMail**
