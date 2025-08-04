@@ -50,6 +50,10 @@ yum install unbound
 
 :bell: At the moment I am not using *unbound* and therefore this section remains incomplete.<br>
 
+We are now ready to install Rspamd.<br>
+🔗 [Installation Rspamd](installation-rspamd)
+
+
 ### Links
 :link: [EPEL Release](https://docs.fedoraproject.org/en-US/epel/)<br>
 :link: [Redis](https://redis.io)<br>
