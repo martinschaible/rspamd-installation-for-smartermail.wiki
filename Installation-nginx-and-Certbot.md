@@ -1,5 +1,3 @@
-## Installation nginx and Certbot
-
 The website needs to have a valid certificate or we use **Let's Encrypt**. I'm to lazy to replace a certificate on yearly base, so i go for Let's Encrypt which is managed by Certbot.
 
 Let's install **nginx** and **Certbot** with this:
