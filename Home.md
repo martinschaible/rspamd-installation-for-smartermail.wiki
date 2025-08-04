@@ -6,7 +6,7 @@ Table of contents:
 :link: [Installation and Configuration Rspamd](installation-and-configuration-rspamd)<br>
 :link: [Installation nginx](installation-nginx)<br>
 :link: [Configuration SmarterMail](configuration-smartermail)<br>
-:link: [Configuration RBLs and URIBLs](configuration-rbls-uribls)<br>
+:link: [Spam Settings SmarterMail versus Rspamd](spam-settings-smarterMail-versus-rspamd)<br>
 :link: [Monitoring Rspamd](monitoring-rspamd)<br>
 :link: [Backup Rspamd](backup-rspamd)<br>
 
