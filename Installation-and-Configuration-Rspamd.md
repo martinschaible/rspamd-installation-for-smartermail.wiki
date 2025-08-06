@@ -163,7 +163,7 @@ Let's see, if our changes we made are really there:
 rspamadm configdump -m
 ```
 
-:point_right: You will see a list of enabled and disbaled modules.
+:point_right: You will see a list of enabled and disabled modules.
 
 If you want to see more, we can dump the configuration into a file:
 
