@@ -9,7 +9,7 @@ The checks affected are:
 
 After two years of use, I've decided to have SmarterMail perform the above-mentioned checks.
 
-## 
+## Disabling checks in Rspamd
 
 SmarterMail is probably in charge for dealing with *Greylisting*, *DMARC* and *DKIM*.
 These services can be disabled in Rspamd by creating these new files:
@@ -26,6 +26,8 @@ enabled = false;
 ```
 
 :point_right: After making these changes, the Rsmapd service must be restarted.
+
+## Enabling checks in SmarterMail
 
 ## Configuration RBLs
 
