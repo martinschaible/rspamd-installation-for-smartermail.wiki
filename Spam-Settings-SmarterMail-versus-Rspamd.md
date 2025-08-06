@@ -25,6 +25,8 @@ Add this line to each file:
 enabled = false;
 ```
 
+:point_right: After making these changes, the Rsmapd service must be restarted.
+
 ## Configuration RBLs
 
 **RBLs installed by SmarterMail**
