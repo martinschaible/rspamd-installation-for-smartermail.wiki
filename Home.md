@@ -12,5 +12,5 @@ Table of contents:
 
 :point_right: My server for Rspamd runs on [AlmaLinux 8](https://almalinux.org/). That's why most of the content is tailored to this operating system.<br>
 :point_right: As soon as Rspamd is released for **AlmaLinux 10**, I will update the wiki.
-
+<br><br><br>
 Made with :heart: and :coffee:
