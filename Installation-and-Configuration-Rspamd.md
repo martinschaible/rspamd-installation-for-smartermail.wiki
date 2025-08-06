@@ -124,7 +124,7 @@ Rspamd lives in the following directories:
 
 :heavy_exclamation_mark: We *only* change files in the folders `/etc/rspamd/local.d` and `/etc/rspamd/override.d`:heavy_exclamation_mark:
 
-Rspamd offers a cool system to apply changes by extending existing configuration files.
+Rspamd offers a simple system to apply changes by extending existing configuration files.
 
 Btw: Rspamd saves **scores** for certain symbols, which we can change in the WebGUI under "Symbols" in the file `/var/lib/rspamd/rspamd_dynamic`.
 
@@ -163,7 +163,7 @@ Let's see, if our changes we made are really there:
 rspamadm configdump -m
 ```
 
-You will see a list of enabled and disbaled modules.
+:point_right: You will see a list of enabled and disbaled modules.
 
 If you want to see more, we can dump the configuration into a file:
 
