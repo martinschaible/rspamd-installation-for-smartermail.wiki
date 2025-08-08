@@ -57,6 +57,25 @@ In WebMail we find the settings under _Settings_, then _Antispam_ and then _Spam
 For all services, at least **Enable Spool Filtering** must be active.<br>
 :point_right: These are the default settings that are set during installation.
 
+```
+cannot register delayed dependency ARC_CHECK -> DKIM_CHECK: destination DKIM_CHECK is missing
+cannot register delayed dependency ARC_SIGNED -> DMARC_CHECK: destination DMARC_CHECK is missing
+cannot register delayed dependency BIMI_CHECK -> DMARC_CHECK: destination DMARC_CHECK is missing
+cannot register delayed dependency KNOWN_MID_CALLBACK -> DKIM_CHECK: destination DKIM_CHECK is missing
+cannot register delayed dependency PHISHING -> DMARC_CHECK: destination DMARC_CHECK is missing
+cannot register delayed dependency RSPAMD_URIBL -> DKIM_CHECK: destination DKIM_CHECK is missing
+cannot register delayed dependency DWL_DNSWL -> DKIM_CHECK: destination DKIM_CHECK is missing
+cannot register delayed dependency DBL -> DKIM_CHECK: destination DKIM_CHECK is missing
+cannot register delayed dependency SEM_URIBL_UNKNOWN -> DKIM_CHECK: destination DKIM_CHECK is missing
+cannot register delayed dependency URIBL_MULTI -> DKIM_CHECK: destination DKIM_CHECK is missing
+cannot register delayed dependency SURBL_MULTI -> DKIM_CHECK: destination DKIM_CHECK is missing
+cannot register delayed dependency SEM_URIBL_FRESH15_UNKNOWN -> DKIM_CHECK: destination DKIM_CHECK is missing
+cannot register delayed dependency WHITELIST_DMARC -> R_DKIM_ALLOW: destination R_DKIM_ALLOW is missing
+cannot register delayed dependency WHITELIST_DMARC -> DMARC_CALLBACK: destination DMARC_CALLBACK is missing
+cannot register delayed dependency WHITELIST_SPF_DKIM -> R_DKIM_ALLOW: destination R_DKIM_ALLOW is missing
+cannot register delayed dependency WHITELIST_DKIM -> R_DKIM_ALLOW: destination R_DKIM_ALLOW is missing
+```
+
 ## Configuration RBLs
 
 **RBLs installed by SmarterMail**
