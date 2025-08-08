@@ -74,6 +74,13 @@ cannot register delayed dependency WHITELIST_DMARC -> R_DKIM_ALLOW: destination 
 cannot register delayed dependency WHITELIST_DMARC -> DMARC_CALLBACK: destination DMARC_CALLBACK is missing
 cannot register delayed dependency WHITELIST_SPF_DKIM -> R_DKIM_ALLOW: destination R_DKIM_ALLOW is missing
 cannot register delayed dependency WHITELIST_DKIM -> R_DKIM_ALLOW: destination R_DKIM_ALLOW is missing
+
+cannot register delayed dependency ARC_CHECK -> SPF_CHECK: destination SPF_CHECK is missing
+cannot register delayed dependency DMARC_CHECK -> R_SPF_ALLOW: destination R_SPF_ALLOW is missing
+cannot register delayed dependency WHITELIST_DMARC -> R_SPF_ALLOW: destination R_SPF_ALLOW is missing
+cannot register delayed dependency WHITELIST_SPF_DKIM -> R_SPF_ALLOW: destination R_SPF_ALLOW is missing
+cannot register delayed dependency WHITELIST_SPF -> R_SPF_ALLOW: destination R_SPF_ALLOW is missing
+
 ```
 
 ## Configuration RBLs
