@@ -43,6 +43,18 @@ dkim_signing, greylist, external_relay, spamtrap, rspamd_update, dcc, p0f, elast
 
 ## Enabling checks in SmarterMail
 
+Now we check in SmarterMail whether the spam checks are enabled and the weight is assigned correctly.<br>
+In WebMail we find the settings under _Settings_, then _Antispam_ and then _Spam Checks_:
+
+| Name        | Settings | Weight |
+|-------------|----------|--------|
+| DKIM        | Pass Weight<br>Fail Weight<br>None Weight<br>Max message size to verify | 0<br>5<br>5<br>0<br>100 |
+| Null Sender |          | 10     |
+| Reverse DNS | Reverse DNS File Weight<br>Forward Confirm Fail Weight<br>Forward Confirm Mismatch Weight | 10<br>10<br>5        |
+| SPF         |          |        |
+
+For all services, at least **Enable Spool Filtering** must be active.
+
 ## Configuration RBLs
 
 **RBLs installed by SmarterMail**
