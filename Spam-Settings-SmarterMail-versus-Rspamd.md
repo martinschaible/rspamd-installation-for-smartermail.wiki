@@ -54,9 +54,9 @@ dkim_signing, greylist, external_relay, spamtrap, rspamd_update, dcc, p0f, elast
 | Hostkarma   | hostkarma.junkemailfilter.com | 127.0.0.1<br>127.0.0.2<br>127.0.0.3<br>127.0.0.4<br>127.0.0.5 | http://wiki.ctyme.com/index.php/Spam_DNS_Lists |
 | SEM - Black | bl.spameatingmonkey.net | 127.0.0.2 | 10 | https://spameatingmonkey.com |
 | SpamCop | bl.spamcop.net | 127.0.0.2 | 5 |https://www.spamcop.net |
-| Spamhaus | zen.spamhaus.org | 127.0.0.2<br>127.0.0.3<br>127.0.0.4<br>127.0.0.5<br>127.0.0.6<br>127.0.0.7<br>127.0.0.10<br>127.0.0.11<br>127.255.255.252<br>127.255.255.254<br>127.255.255.255 | 10<br>10<br>15<br>15<br>15<br>15<br>10<br>10<br>0<br>0<br>0  | https://www.spamhaus.org |
+| Spamhaus | zen.spamhaus.org | 127.0.0.2<br>127.0.0.3<br>127.0.0.4<br>127.0.0.5<br>127.0.0.6<br>127.0.0.7<br>127.0.0.10<br>127.0.0.11<br>127.255.255.252<br>127.255.255.254<br>127.255.255.255 | 10<br>10<br>15<br>15<br>15<br>15<br>10<br>10<br>0<br>0<br>0 | https://www.spamhaus.org |
 | Surriel | psbl.surriel.com | 127.0.0.2 | 10 | https://psbl.org |
-| Truncate | truncate.gbudb.net | 127.0.0.2 | 5 | - | http://gbudb.com/truncate/index.jsp |
+| Truncate | truncate.gbudb.net | 127.0.0.2 | 5 | http://gbudb.com/truncate/index.jsp |
 | UCEProtect Level 1 | dnsbl-1.uceprotect.net | * | 4 (5)  | https://www.uceprotect.net |
 | UCEProtect Level 2 | dnsbl-2.uceprotect.net | * | 5 (10) | https://www.uceprotect.net  |
 
