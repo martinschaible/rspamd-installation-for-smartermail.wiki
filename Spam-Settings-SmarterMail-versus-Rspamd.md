@@ -48,9 +48,9 @@ In WebMail we find the settings under _Settings_, then _Antispam_ and then _Spam
 
 | Name        | Settings | Weight |
 |-------------|----------|--------|
-| DKIM        | Pass Weight<br>Fail Weight<br>None Weight<br>Max message size to verify | 0<br>5<br>5<br>0<br>100 |
-| Null Sender |          | 10     |
-| Reverse DNS | Reverse DNS File Weight<br>Forward Confirm Fail Weight<br>Forward Confirm Mismatch Weight | 10<br>10<br>5 |
+| DKIM        | Pass Weight<br>Fail Weight<br>None Weight<br>Max message size to verify | 0<br>10<br>5<br>0<br>100 |
+| Null Sender |          | 20     |
+| Reverse DNS | Reverse DNS File Weight<br>Forward Confirm Fail Weight<br>Forward Confirm Mismatch Weight | 15<br>10<br>5 |
 | SPF         | Pass Weight<br>Fail Weight<br>Soft Fail Weight<br>Neutral Weight<br>Permanent Error Weight<br>None Weight | 0<br>10<br>5<br>5<br>10<br>10 |
 
 For all services, at least **Enable Spool Filtering** must be active.
