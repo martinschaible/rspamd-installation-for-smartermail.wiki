@@ -53,7 +53,8 @@ In WebMail we find the settings under _Settings_, then _Antispam_ and then _Spam
 | Reverse DNS | Reverse DNS File Weight<br>Forward Confirm Fail Weight<br>Forward Confirm Mismatch Weight | 10<br>10<br>5 |
 | SPF         | Pass Weight<br>Fail Weight<br>Soft Fail Weight<br>Neutral Weight<br>Permanent Error Weight<br>None Weight | 0<br>10<br>10<br>5<br>10<br>10 |
 
-For all services, at least **Enable Spool Filtering** must be active.
+For all services, at least **Enable Spool Filtering** must be active.<br>
+:point_right: These are the default settings that are set during installation.
 
 ## Configuration RBLs
 
