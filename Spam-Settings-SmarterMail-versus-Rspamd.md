@@ -27,6 +27,20 @@ enabled = false;
 
 :point_right: After making these changes, the Rsmapd service must be restarted.
 
+Now let's check whether the modules are actually disabled. To do this, we dump the configuration to the screen:
+
+```
+rspamadm configdump -m
+```
+
+The information under **Modules disabled (explicitly)** shows us the explicitly disabled modules.<br>
+It should look like this:
+
+```
+dkim_signing, greylist, external_relay, spamtrap, rspamd_update, dcc, p0f, elastic, aws_s3, http_headers, gpt, known_senders, contextal
+```
+
+
 ## Enabling checks in SmarterMail
 
 ## Configuration RBLs
