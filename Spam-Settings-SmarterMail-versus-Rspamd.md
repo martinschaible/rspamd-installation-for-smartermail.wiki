@@ -14,10 +14,11 @@ After two years of use, I've decided to have SmarterMail perform the above-menti
 SmarterMail is probably in charge for dealing with *Greylisting*, *DMARC* and *DKIM*.
 These services can be disabled in Rspamd by creating these new files:
 
-* `/etc/rspamd/local.d/greylist.conf`
 * `/etc/rspamd/local.d/dkim.conf`
 * `/etc/rspamd/local.d/dkim_signing.conf`
 * `/etc/rspamd/local.d/dmarc.conf`
+* `/etc/rspamd/local.d/greylist.conf`
+* `/etc/rspamd/local.d/spf.conf`
 
 Add this line to each file:
 
