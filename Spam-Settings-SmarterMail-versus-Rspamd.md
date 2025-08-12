@@ -8,11 +8,11 @@ The checks affected are:
 * Null Sender
 * RBLs and URIBLs
 
-I actually wanted SmarterMail to continue checking DKIM, DMARC, and SPF. The reasons for this were:
+I actually wanted SmarterMail to continue checking *DKIM*, *DMARC*, and *SPF*. The reasons for this were:
 - When Rspamd fails, at least some spam checks remain.
 - It's easier to handle in SmarterMail.
 
-A test showed that DKIM, DMARC, and SPF are required by other checks. An "rspamadm configdump -m" then displays these errors:
+A test showed that *DKIM*, *DMARC* and *SPF* are required by other checks. An "rspamadm configdump -m" then displays these errors:
 
 ```
 cannot register delayed dependency ARC_CHECK -> DKIM_CHECK: destination DKIM_CHECK is missing
@@ -37,6 +37,11 @@ cannot register delayed dependency WHITELIST_SPF_DKIM -> R_DKIM_ALLOW: destinati
 cannot register delayed dependency WHITELIST_SPF_DKIM -> R_SPF_ALLOW: destination R_SPF_ALLOW is missing
 cannot register delayed dependency WHITELIST_DKIM -> R_DKIM_ALLOW: destination R_DKIM_ALLOW is missing
 ```
+
+### What do we do now?
+Let's continue to let Rspamd perform the checks.
+
+To do this, we disable the checks in SmarterMail and check the scoring of the checks in Rspamd.
 
 ## Disabling checks in Rspamd
 
@@ -70,6 +75,8 @@ It should look like this:
 dkim_signing, greylist, external_relay, spamtrap, rspamd_update, dcc, p0f, elastic, aws_s3, http_headers, gpt, known_senders, contextal
 ```
 
+
+## Disabling checks in SmarterMail
 
 ## Enabling checks in SmarterMail
 
