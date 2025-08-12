@@ -37,7 +37,6 @@ cannot register delayed dependency WHITELIST_SPF_DKIM -> R_DKIM_ALLOW: destinati
 cannot register delayed dependency WHITELIST_SPF_DKIM -> R_SPF_ALLOW: destination R_SPF_ALLOW is missing
 cannot register delayed dependency WHITELIST_DKIM -> R_DKIM_ALLOW: destination R_DKIM_ALLOW is missing
 ```
-
 ### What do we do now?
 Let's continue to let Rspamd perform the checks.
 
