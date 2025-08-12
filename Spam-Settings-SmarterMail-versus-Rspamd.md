@@ -1,4 +1,4 @@
-Some spam checks can be performed by Rspamd and SmarterMail. We now need to decide who will handle which tasks.<br>
+Some spam checks can be performed by **Rspamd** and **SmarterMail**. We now need to decide who will handle which tasks.<br>
 The checks affected are:
 * Greylisting
 * DKIM
