@@ -12,6 +12,12 @@ I actually wanted SmarterMail to continue checking *DKIM*, *DMARC*, and *SPF*. T
 - When Rspamd fails, at least some spam checks remain.
 - It's easier to handle in SmarterMail.
 
+Two annoying problems with Rspamd:
+- Sometimes, emails don't reach Rspamd (1 in 1,000).
+- Occasionally, Rspamd doesn't fully scan emails. After four or five checks, Rspamd stops scanning.
+
+In these cases, SmarterMail's checks are the last hope.
+
 A test showed that *DKIM*, *DMARC* and *SPF* are required by other checks. An "rspamadm configdump -m" then displays these errors:
 
 ```
