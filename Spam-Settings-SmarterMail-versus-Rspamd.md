@@ -103,6 +103,11 @@ For all services, at least **Enable Spool Filtering** must be active.<br>
 
 ## Configuration RBLs
 
+It is noteworthy that the blocklists are failing more and more and are slowly no longer as relevant for spam checking as they once were.
+
+I like the idea of having SmarterMail check blocklists instead of Rspamd. Managing blocklists in SmarterMail is super easy and saves you from fiddling with config files.
+
+
 **RBLs installed by SmarterMail**
 
 | Name        | Host | IP Address | Weight | URL |
