@@ -18,6 +18,7 @@ We suffer with two annoying problems with Rspamd:
 
 In these cases, SmarterMail's checks are the last hope.
 
+### Bad news
 A test showed that *DKIM*, *DMARC* and *SPF* are required by other checks. An "rspamadm configdump -m" then displays these errors:
 
 ```
