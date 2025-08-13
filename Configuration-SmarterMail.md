@@ -6,6 +6,8 @@ This part is very easy. Login to your SmarterMail Server as an administrator, ch
 ✏️ Enter *Learnspam Endpoint*, which is **/learnspam**<br>
 ✏️ Enter *Learnham Endpoint*, which is **/learnham**<br>
 
+:boom: Hello Linux: If Rspamd is running on the *same server* as SmarterMail, the *Rspamd server address* is: **http://127.0.0.1:11334**. There's no need to go through the proxy. 
+
 Save this configuration.
 
 On the same page hit "Spam Checks" and click " Remote Rspamd"<br>
