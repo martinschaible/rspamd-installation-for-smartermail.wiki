@@ -114,7 +114,7 @@ I like the idea of having SmarterMail check blocklists instead of Rspamd. Managi
 |-------------|------|------------|--------|-----|
 | Backscatter | ips.backscatterer.org | 127.0.0.2  | 4 (5) | https://www.backscatterer.org |
 | Barracuda   | b.barracudacentral.org | 127.0.0.2  | 5  | https://www.barracudacentral.org |
-| Hostkarma   | hostkarma.junkemailfilter.com | 127.0.0.1<br>127.0.0.2<br>127.0.0.3<br>127.0.0.4<br>127.0.0.5 | -2<br>5<br>5<br>5<br>0 |http://wiki.ctyme.com/index.php/Spam_DNS_Lists |
+| Hostkarma   | hostkarma.junkemailfilter.com | 127.0.0.1<br>127.0.0.2<br>127.0.0.3<br>127.0.0.4<br>127.0.0.5 | -2<br>5<br>2 (5)<br>5<br>0 |http://wiki.ctyme.com/index.php/Spam_DNS_Lists |
 | SEM - Black | bl.spameatingmonkey.net | 127.0.0.2 | 10 | https://spameatingmonkey.com |
 | SpamCop | bl.spamcop.net | 127.0.0.2 | 5 |https://www.spamcop.net |
 | Spamhaus | zen.spamhaus.org | 127.0.0.2<br>127.0.0.3<br>127.0.0.4<br>127.0.0.5<br>127.0.0.6<br>127.0.0.7<br>127.0.0.10<br>127.0.0.11<br>127.255.255.252<br>127.255.255.254<br>127.255.255.255 | 10<br>10<br>15<br>15<br>15<br>15<br>10<br>10<br>0<br>0<br>0 | https://www.spamhaus.org |
