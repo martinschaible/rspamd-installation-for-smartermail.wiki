@@ -142,15 +142,17 @@ First, we check whether the configuration is correct. Any typos would now be rev
 rspamadm configtest
 ```
 
-The result is a simple **syntax oaky**. So far, so good.
+The result is a simple **syntax okay**. So far, so good.
 
-Then we check if Rspamd answers to requests:
+Rspamd can display the complete configuration. The information is so large that we're redirecting it to a file:
 
 ```
-curl 127.0.0.1:13344
+rspamadm configdump > /etc/rspamd/configdump.txt"
 ```
 
-The markup of the WebGui should be visible. Then we enter this:
+## Communication Checks
+
+Now we check whether Rspamd responds to requests:
 
 ```
 curl 127.0.0.1:13344/checkv2
@@ -162,21 +164,12 @@ Rspamd dumps some results:
 {"is_skipped":false,"score":0.0,"required_score":100.0,"action":"no action","thresholds":{"reject":100.0,"add header":6.0,"greylist":4.0},"symbols":{},"messages":{},"time_real":0.003437,"milter":{"remove_headers":{"X-Spam":0}}}
 ```
 
+Now we test the WebUI. The markup of the WebGui should be visible:
+```
+curl 127.0.0.1:13344
+```
+
 So far so good.
-
-Let's see, if our changes we made are really there:
-
-```
-rspamadm configdump -m
-```
-
-:point_right: You will see a list of enabled and disabled modules.
-
-If you want to see more, we can dump the configuration into a file:
-
-```
-rspamadm configdump > /etc/rspamd/configdump.txt"
-```
 
 At this time, Rspamd is not able to communicate with our SmarterMail-Server. Also the WebGUI isn't available from the outside. The port *11334* is bound to localhost only. We need now a **reverse proxy**!<br>
 :link: [Installation Nginx and Certbot](installation-nginx-and-certbot)
