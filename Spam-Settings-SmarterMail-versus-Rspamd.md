@@ -74,6 +74,8 @@ Now let's check whether the modules are actually disabled. To do this, we dump t
 rspamadm configdump -m
 ```
 
+:point_right: You will see a list of enabled and disabled modules.
+
 The information under **Modules disabled (explicitly)** shows us the explicitly disabled modules.<br>
 It should look like this:
 
