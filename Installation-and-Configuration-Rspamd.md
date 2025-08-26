@@ -137,6 +137,13 @@ Let's start Rspamd and see what happens.<br>
 systemctl start rspamd
 ```
 
+First, we check whether the configuration is correct. Any typos would now be revealed.
+```
+rspamadm configtest
+```
+
+The result is a simple **syntax oaky**. So far, so good.
+
 Then we check if Rspamd answers to requests:
 
 ```
