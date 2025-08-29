@@ -109,6 +109,25 @@ It is noteworthy that the blocklists are failing more and more and are slowly no
 
 I like the idea of having SmarterMail check blocklists instead of Rspamd. Managing blocklists in SmarterMail is super easy and saves you from fiddling with config files.
 
+**RBLs installed by Rspamd**
+Spamhaus
+Mailspike
+Senderscore
+Senderscore Reputation
+SEM
+SEM IPv6
+DNSWL
+Virusfree
+BlocklistDE
+DNSWL_DWL
+RSPAMD
+MSBL_EBL
+SURB Multi
+SURBL_HashBl
+URIBL
+DBL
+SEM Uribl
+SEM URIBL fresh
 
 **RBLs installed by SmarterMail**
 
