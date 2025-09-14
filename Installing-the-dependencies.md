@@ -50,7 +50,7 @@ yum install unbound
 
 :bell: At the moment I am not using *unbound* and therefore this section remains incomplete.<br>
 
-We are now ready to install Rspamd.<br>
+We are now ready to install Rspamd:<br>
 🔗 [Installation Rspamd](installation-and-configuration-rspamd)
 
 
