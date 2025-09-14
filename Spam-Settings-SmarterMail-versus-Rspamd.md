@@ -102,4 +102,4 @@ For all services, at least **Enable Spool Filtering** must be active.<br>
 :point_right: These are the default settings that are set during installation.
 
 ### Links
-:link: [Recommended SPAM Settings](https://portal.smartertools.com/kb/a2734/recommended-spam-settings.aspx)
+:link: [SmarterTools Recommended SPAM Settings](https://portal.smartertools.com/kb/a2734/recommended-spam-settings.aspx)
