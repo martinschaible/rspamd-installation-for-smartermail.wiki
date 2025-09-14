@@ -171,5 +171,5 @@ curl 127.0.0.1:13344
 
 So far so good.
 
-At this time, Rspamd is not able to communicate with our SmarterMail-Server. Also the WebGUI isn't available from the outside. The port *11334* is bound to localhost only. We need now a **reverse proxy**!<br>
+At this time, Rspamd is not able to communicate with our SmarterMail-Server. Also the WebGUI isn't available from the outside. The port *11334* is bound to localhost only. We need now a **reverse proxy**:<br>
 :link: [Installation Nginx and Certbot](installation-nginx-and-certbot)
