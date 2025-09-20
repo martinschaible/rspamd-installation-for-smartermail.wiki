@@ -6,4 +6,3 @@ Table of contents:
 :link: [Installation nginx and Certbot](installation-nginx-and-certbot)<br>
 :link: [Spam Settings SmarterMail versus Rspamd](spam-settings-smarterMail-versus-rspamd)<br>
 :link: [Monitoring Rspamd](monitoring-rspamd)<br>
-:link: [Backup Rspamd](backup-rspamd)<br>
