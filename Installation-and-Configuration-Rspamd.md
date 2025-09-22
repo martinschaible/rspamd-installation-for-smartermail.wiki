@@ -34,21 +34,7 @@ Rspamd offers a simple system to apply changes by extending existing configurati
 
 Btw: Rspamd saves **scores** for certain symbols, which we can change in the WebGUI under "Symbols" in the file `/var/lib/rspamd/rspamd_dynamic`.
 
-## First Start!
 
-Let's start Rspamd and see what happens.<br>
-:arrow_right: After starting, check the log file `var/log/rspamd/rspamd.log`. Watchout for any errors.
-
-```
-systemctl start rspamd
-```
-
-First, we check whether the configuration is correct. Any typos would now be revealed.
-```
-rspamadm configtest
-```
-
-The result is a simple **syntax okay**. So far, so good.
 
 Rspamd can display the complete configuration. The information is so large that we're redirecting it to a file:
 
@@ -58,17 +44,6 @@ rspamadm configdump > /etc/rspamd/configdump.txt"
 
 ## Communication Checks
 
-Now we check whether Rspamd responds to requests:
-
-```
-curl 127.0.0.1:13344/checkv2
-```
-
-Rspamd dumps some results:
-
-```
-{"is_skipped":false,"score":0.0,"required_score":100.0,"action":"no action","thresholds":{"reject":100.0,"add header":6.0,"greylist":4.0},"symbols":{},"messages":{},"time_real":0.003437,"milter":{"remove_headers":{"X-Spam":0}}}
-```
 
 Now we test the WebUI. The markup of the WebGui should be visible:
 ```
