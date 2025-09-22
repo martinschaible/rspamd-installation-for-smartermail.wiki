@@ -1,52 +1,3 @@
-## Installation Rspamd
-
-The installation itself is quite simple. We will install the latest stable version of Rspamd from its official repository.
-First we need to download the product. Depending the OS you use, this page should be read: [Rspamd Downloads](https://www.rspamd.com/downloads.html).
-
-:exclamation: **AlmaLinux 10 is not supported at the moment.**
-
-For AlmaLinux 8 we continue with this:
-
-```
-curl https://rspamd.com/rpm-stable/centos-8/rspamd.repo > /etc/yum.repos.d/rspamd.repo
-rpm --import https://rspamd.com/rpm-stable/gpg.key
-```
-
-For AlmaLinux 9 we continue with this:
-
-```
-curl https://rspamd.com/rpm-stable/centos-9/rspamd.repo > /etc/yum.repos.d/rspamd.repo
-rpm --import https://rspamd.com/rpm-stable/gpg.key
-```
-
-This is the content of the file `/etc/yum.repos.d/rspamd.repo`:
-
-```
-[rspamd]
-name=Rspamd stable repository
-baseurl=http://rspamd.com/rpm-stable/centos-9/$basearch
-enabled=1
-gpgcheck=1
-repo_gpgcheck=1
-gpgkey=http://rspamd.com/rpm/rspamd.asc
-```
-
-
-Now we update the system and the installation can be started:
-
-```
-dnf update
-dnf install rspamd
-```
-
-The product should start at startup of the server:
-
-```
-systemctl enable rspamd
-```
-
-:point_up: Before we start Rspamd for the first time, we need to provide a suitable configuration.
-
 ## Configuration Rspamd
 
 After starting Rspamd, i had many errors related to Redis in the log. Replacing `localhost` with `127.0.0.1` did help.
@@ -56,30 +7,8 @@ Create the new file `/etc/rspamd/local.d/redis.conf` and these two settings:
 read_servers = "127.0.0.1:6379";
 write_servers = "127.0.0.1:6379";
 ```
-
-Originally the timeout is set to one second and the numbers of sockets is set to 16.
-We are increasing the values by creating the file `/etc/rspamd/local.d/options.conf`:
-
-```
-dns {
-    timeout = 10s;
-    sockets = 32;
-    retransmits = 5;
-}
-```
  
-We need to change the backend for statistics from *sqlite* to *redis* by creating the file `/etc/rspamd/local.d/classifier-bayes.conf`. Add these settings:
 
-```
-servers = "127.0.0.1";
-backend = "redis";
-```
-
-Rspamd rejects mails after reaching a score of 15. I think, that rejecting mails is a very bad idea and can cause legal problems. Therefore i have set the score to a very high value by creating the file `/etc/rspamd/local.d/actions.conf`:
-
-```
-reject = 500;
-```
 
 Now the password for accessing the WebGui must be set. This will be done on the shell with the commandline administration tool. Enter this:
 
@@ -172,4 +101,3 @@ curl 127.0.0.1:13344
 So far so good.
 
 At this time, Rspamd is not able to communicate with our SmarterMail-Server. Also the WebGUI isn't available from the outside. The port *11334* is bound to localhost only. We need now a **reverse proxy**:<br>
-:link: [Installation Nginx and Certbot](installation-nginx-and-certbot)
