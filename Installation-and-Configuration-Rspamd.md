@@ -7,14 +7,6 @@ Create the new file `/etc/rspamd/local.d/redis.conf` and these two settings:
 read_servers = "127.0.0.1:6379";
 write_servers = "127.0.0.1:6379";
 ```
- 
-I'm not sure, if this is really needed: I have added the file `/etc/rspamd/local.d/worker-normal.inc` with this setting:
-
-```
-bind_socket = "127.0.0.1:11333";
-```
-
-Probably this binding is set by default.
 
 ## Directories
 
