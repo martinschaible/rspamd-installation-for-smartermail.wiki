@@ -8,14 +8,6 @@ read_servers = "127.0.0.1:6379";
 write_servers = "127.0.0.1:6379";
 ```
  
-Rspamd talks with the mailserver over the same URL like the WebGUI. Therefore we have add the IP address of the mail server as secure IP address to the file `/etc/rspamd/local.d/worker-controller.inc`:
-
-```
-secure_ip = "127.0.0.1, xxx.xxx.xxx.xxx";
-```
-
-*127.0.0.1* needs to be added to!
-
 I'm not sure, if this is really needed: I have added the file `/etc/rspamd/local.d/worker-normal.inc` with this setting:
 
 ```
