@@ -31,7 +31,7 @@ Btw: Rspamd saves **scores** for certain symbols, which we can change in the Web
 Rspamd can display the complete configuration. The information is so large that we're redirecting it to a file:
 
 ```
-rspamadm configdump > /etc/rspamd/configdump.txt"
+rspamadm configdump > /etc/rspamd/configdump.txt
 ```
 
 ## Communication Checks
